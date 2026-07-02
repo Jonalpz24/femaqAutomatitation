@@ -1,4 +1,4 @@
-# FEMAQ Automation 🚀
+# FEMAQ Automation 
 
 WhatsApp automation system for customer service and machinery rental inquiries in construction businesses.
 
